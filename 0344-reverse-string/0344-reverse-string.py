@@ -10,6 +10,7 @@ class Solution:
             temp = s[i]
             s[i] = s[j]
             s[j] = temp
-
             i = i + 1
-            j = j - 1 
+            j = j - 1
+
+        return s
