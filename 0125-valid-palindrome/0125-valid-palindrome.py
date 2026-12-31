@@ -3,20 +3,20 @@ class Solution:
         i = 0
         j = len(s) - 1
 
-        while i < j :
-            right = s[j]
-            left = s[i]
-
-            if not right.isalnum():
-                j = j - 1
-                continue
-            if not left.isalnum():
+        while i < j:
+            if not s[i].isalnum():
                 i = i + 1
                 continue
+            
+            if not s[j].isalnum():
+                j = j - 1
+                continue
 
-            if left.lower() != right.lower():
+            if s[i].lower() != s[j].lower():
                 return False
+
             
             i = i + 1
             j = j - 1
+
         return True
