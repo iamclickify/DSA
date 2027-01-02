@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/iamclickify/DSA/tree/main/0001-two-sum/) | Easy |
 | [0169-majority-element](https://github.com/iamclickify/DSA/tree/main/0169-majority-element/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/iamclickify/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -106,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0125-valid-palindrome](https://github.com/iamclickify/DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/iamclickify/DSA/tree/main/0344-reverse-string/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/iamclickify/DSA/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/iamclickify/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/iamclickify/DSA/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/iamclickify/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/iamclickify/DSA/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
